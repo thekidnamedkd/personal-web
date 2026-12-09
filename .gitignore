@@ -19,3 +19,4 @@ dist-ssr
 # Astro and Cloudflare
 .astro
 .wrangler
+public/*.pdf

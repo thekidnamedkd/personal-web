@@ -1,3 +1,15 @@
 # Static files get a type from their extension but no charset; llms.txt is UTF-8.
 /*.txt
   Content-Type: text/plain; charset=utf-8
+
+# The PDF CVs are for sending to people, not for indexing. noindex only works
+# on a fetchable URL, so robots.txt deliberately does not Disallow these; this
+# header is the whole mechanism.
+/cv-plain.pdf
+  Content-Type: application/pdf
+  Content-Disposition: attachment; filename="Kevin Davis - CV (plain).pdf"
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+/cv-visual.pdf
+  Content-Type: application/pdf
+  Content-Disposition: attachment; filename="Kevin Davis - CV (visual).pdf"
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
