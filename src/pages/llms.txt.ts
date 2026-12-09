@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 
-import { NAME, PROFILES, SITE, TAGLINE } from "../site";
+import { NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
 
 const section = async (name: "work" | "snapshot") => {
   const groups = await getCollection(name);
@@ -24,6 +24,12 @@ export const GET: APIRoute = async () => {
     `# ${NAME}`,
     "",
     `> ${TAGLINE}`,
+    "",
+    `## CV`,
+    "",
+    `- [CV (Markdown)](${SITE}/cv.md)`,
+    `- [CV (JSON Resume)](${SITE}/cv.json)`,
+    `- Terminal: \`${SSH_COMMAND}\``,
     "",
     `## Work (${SITE}/)`,
     "",

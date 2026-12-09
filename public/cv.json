@@ -1,0 +1,213 @@
+{
+  "basics": {
+    "name": "Kevin Davis",
+    "label": "Senior Product Engineer",
+    "email": "whomst@kevind.xyz",
+    "url": "https://kevin-davis.com",
+    "summary": "Senior Product Engineer with a systems mindset, working between design and engineering to turn ambiguous ideas into clear, resilient products. I build reusable UX patterns, pragmatic architecture and AI-assisted workflows, with security designed in from the start—creating products that give people more capability, not more to manage.",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "thekidnamedkd",
+        "url": "https://github.com/thekidnamedkd"
+      },
+      {
+        "network": "Studio",
+        "username": "grosspoetrysystems",
+        "url": "https://grosspoetry.systems"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Gross Poetry Systems",
+      "position": "Principal",
+      "url": "https://grosspoetry.systems",
+      "startDate": "2026",
+      "summary": "Independent studio practice",
+      "highlights": [
+        "Building open-source control tools for AI agents in Go and TypeScript; 5 released, including an agent-queryable docs compiler, a review gate for agent-authored PRs and a deterministic agent-readiness score."
+      ]
+    },
+    {
+      "name": "Aragon",
+      "position": "Senior Product Engineer",
+      "url": "https://github.com/aragon/app",
+      "startDate": "2024-01",
+      "endDate": "2026-12",
+      "summary": "Promoted from Product Engineer · Remote",
+      "highlights": [
+        "#1 contributor to Aragon App, the open-source governance platform: 452 commits, +207k / −117k lines, and reviews on 31% of all merged PRs across 12 engineers.",
+        "Built multi-party approval workflows end to end: transaction review, execution and safety checks before signing (Safe multisig).",
+        "Technical lead on a multi-year, $1M+ client engagement; owned roadmap, budget and delivery.",
+        "Made gov-ui-kit, Aragon's open-source design system, AI-ready: Storybook-documented components that power an AI design-to-code workflow.",
+        "Migrated the monorepo to Biome (1,406 files) and built the team's AI coding-agent tooling: guardrail skills and a shared skills system.",
+        "Shipped dedicated workspaces for five partner organisations in one codebase; 144 tickets closed across 30 releases."
+      ]
+    },
+    {
+      "name": "Seed Club",
+      "position": "Product Engineer",
+      "startDate": "2022-07",
+      "endDate": "2023-01",
+      "highlights": [
+        "Built a community launch platform, member social network and e-commerce storefront (Next.js, GraphQL, Postgres, Shopify)."
+      ]
+    },
+    {
+      "name": "JOYWORLD",
+      "position": "Product Lead",
+      "startDate": "2021-01",
+      "endDate": "2022-07",
+      "highlights": [
+        "Rebuilt the studio site from Webflow to Node.js and React, with CI/CD and AWS infrastructure (S3, Lambda, EventBridge)."
+      ]
+    },
+    {
+      "name": "Earlier",
+      "position": "Arts management, music PR, experiential events"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["TypeScript", "Go", "Python", "Solidity"]
+    },
+    {
+      "name": "AI",
+      "keywords": [
+        "Agentic workflows",
+        "Agent skills",
+        "MCP",
+        "Pi",
+        "Multi-model and self-hosted LLMs"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Design systems",
+        "Storybook",
+        "Figma"
+      ]
+    },
+    {
+      "name": "Backend \u0026 infra",
+      "keywords": [
+        "Node.js",
+        "GraphQL",
+        "Postgres",
+        "Auth and permissions",
+        "AWS",
+        "Cloudflare",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Tooling",
+      "keywords": [
+        "Monorepos (pnpm, Turborepo, Bun)",
+        "Biome",
+        "Jest",
+        "Vitest"
+      ]
+    }
+  ],
+  "meta": {
+    "headline": "Design engineering · AI agent tooling · TypeScript, React, Go",
+    "remote": true,
+    "projects": [
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "Poolboy",
+        "status": "released",
+        "language": "Go",
+        "url": "https://github.com/grosspoetrysystems/poolboy",
+        "summary": "Maintains software docs as portable Markdown and compiles them into a static corpus agents can query."
+      },
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "Helicopter",
+        "status": "released",
+        "url": "https://github.com/grosspoetrysystems/helicopter",
+        "summary": "Intake and governance for human, AI-assisted and agent-authored contributions, with a human who merges."
+      },
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "Vernacular",
+        "status": "released",
+        "language": "Go",
+        "url": "https://github.com/grosspoetrysystems/vernacular",
+        "summary": "A private working space beside each repository, so agent work doesn't end up in commits."
+      },
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "OOMPF",
+        "status": "released",
+        "language": "TypeScript",
+        "url": "https://oompf.run",
+        "summary": "Share, inspect and install reproducible OMP agent profiles."
+      },
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "Crooked Pattern",
+        "status": "released",
+        "language": "TypeScript",
+        "url": "https://github.com/grosspoetrysystems/crooked-pattern",
+        "summary": "A deterministic, evidence-backed score for how ready a repo or website is for AI agents."
+      },
+      {
+        "studio": "Gross Poetry Systems",
+        "name": "Sea Noise",
+        "status": "in progress",
+        "language": "Go",
+        "url": "https://github.com/grosspoetrysystems/sea-noise",
+        "summary": "A local-first Go runtime for retrieval and context assembly over a Markdown vault."
+      }
+    ],
+    "numbers": [
+      {
+        "studio": "Aragon",
+        "label": "Commits to main",
+        "value": "452",
+        "note": "#1 in the repo"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Merged PRs",
+        "value": "197",
+        "note": "15% of all 1,309"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Hand-written lines",
+        "value": "+207k / −117k",
+        "note": "largest contribution on record"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Merged PRs reviewed",
+        "value": "409",
+        "note": "31% of all, across 12 engineers"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Inline review comments",
+        "value": "779"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Product tickets closed",
+        "value": "144"
+      },
+      {
+        "studio": "Aragon",
+        "label": "Releases shipped in",
+        "value": "30"
+      }
+    ]
+  }
+}

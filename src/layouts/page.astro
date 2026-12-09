@@ -8,7 +8,7 @@ import Github from "../icons/github.svg";
 import Mail from "../icons/mail.svg";
 import Spotify from "../icons/spotify.svg";
 import X from "../icons/x.svg";
-import { NAME, PROFILES, SITE, TAGLINE } from "../site";
+import { NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
 
 const { title = "kd" } = Astro.props as { title?: string };
 const url = new URL(Astro.url.pathname, SITE).href;
@@ -52,6 +52,8 @@ const person = {
     <meta property="og:image:alt" content={`${NAME}: ${TAGLINE}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="text/markdown" title="CV" href="/cv.md" />
+    <link rel="alternate" type="application/json" title="CV (JSON Resume)" href="/cv.json" />
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
   </head>
@@ -71,6 +73,13 @@ const person = {
             <a class="text-ink text-sm leading-none no-underline lg:text-base" href="https://x.com/thekidnamedkd">@thekidnamedkd</a>
             <div class="border-ink w-full border-b"></div>
             <p class="m-0 text-sm lg:text-base">{TAGLINE}</p>
+            <span class="relative">
+              {/* Tap to select on mobile, one click to copy the command for a shell. */}
+              <button aria-label={`Copy "${SSH_COMMAND}"`} class="text-ink hover:text-hover font-mono mt-1 cursor-pointer border-0 bg-transparent p-0 text-left text-xs leading-none lg:text-sm" data-copy={SSH_COMMAND} data-ssh type="button">
+                {SSH_COMMAND}
+              </button>
+              <output class="border-ink bg-panel absolute bottom-full left-0 mb-2 hidden rounded-xs border px-2 py-1 text-xs whitespace-nowrap shadow-[2px_2px_0_black]" data-ssh-status></output>
+            </span>
           </div>
         </div>
         <div class="flex-1"></div>
@@ -113,28 +122,39 @@ const person = {
     </div>
 
     <script>
-      const button = document.querySelector<HTMLButtonElement>("[data-email]");
-      const status = document.querySelector<HTMLOutputElement>("[data-email-status]");
-      let timer: ReturnType<typeof setTimeout> | undefined;
-      button?.addEventListener("click", async () => {
-        if (!status) {
-          return;
-        }
-        const email = ["whomst", "kevind.xyz"].join("@");
-        clearTimeout(timer);
-        status.classList.remove("hidden");
-        try {
-          await navigator.clipboard.writeText(email);
-          status.textContent = `Copied ${email}`;
-          timer = setTimeout(() => status.classList.add("hidden"), 2000);
-        } catch {
-          // No clipboard: show the address as a mail link and leave it up.
-          const link = document.createElement("a");
-          link.href = `mailto:${email}`;
-          link.textContent = email;
-          status.replaceChildren(link);
-        }
-      });
+      // Both copy buttons share one handler. The email is assembled on click,
+      // so it never sits in the page for scrapers.
+      const copyable = [
+        { button: "[data-email]", status: "[data-email-status]", text: () => ["whomst", "kevind.xyz"].join("@"), href: (t: string) => `mailto:${t}` },
+        { button: "[data-ssh]", status: "[data-ssh-status]", text: (el: HTMLElement) => el.dataset.copy ?? "", href: () => {} },
+      ];
+      for (const { button, status, text, href } of copyable) {
+        const source = document.querySelector<HTMLButtonElement>(button);
+        const target = document.querySelector<HTMLOutputElement>(status);
+        let timer: ReturnType<typeof setTimeout> | undefined;
+        source?.addEventListener("click", async () => {
+          if (!target) {
+            return;
+          }
+          const value = text(source);
+          clearTimeout(timer);
+          target.classList.remove("hidden");
+          try {
+            await navigator.clipboard.writeText(value);
+            target.textContent = `Copied ${value}`;
+            timer = setTimeout(() => target.classList.add("hidden"), 2000);
+          } catch {
+            // No clipboard: show the value as a link and leave it up.
+            const link = document.createElement("a");
+            const url = href(value);
+            if (url) {
+              link.href = url;
+            }
+            link.textContent = value;
+            target.replaceChildren(link);
+          }
+        });
+      }
     </script>
   </body>
 </html>

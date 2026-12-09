@@ -3,6 +3,9 @@
 export const SITE = process.env.SITE_URL ?? "https://kevin-davis.com";
 export const NAME = "Kevin Davis";
 // Header, share card, meta description, llms.txt and JSON-LD. The page title carries NAME, so the description is this alone.
+// The CV over SSH: the header button and llms.txt both read this.
+export const SSH_HOST = "cv.kevin-davis.com";
+export const SSH_COMMAND = `ssh ${SSH_HOST}`;
 export const TAGLINE = "fullstack dev with analogue interests";
 
 /** Profiles elsewhere: the footer icons, llms.txt and the JSON-LD `sameAs` all read this. */
