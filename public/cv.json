@@ -35,7 +35,7 @@
       "url": "https://github.com/aragon/app",
       "startDate": "2024-01",
       "endDate": "2026-12",
-      "summary": "Promoted from Product Engineer · Remote",
+      "summary": "Long-term contract via In The Paint LLC · Promoted from Product Engineer · Remote",
       "highlights": [
         "#1 contributor to Aragon App, the open-source governance platform: 452 commits, +207k / −117k lines, and reviews on 31% of all merged PRs across 12 engineers.",
         "Built multi-party approval workflows end to end: transaction review, execution and safety checks before signing (Safe multisig).",
@@ -44,6 +44,13 @@
         "Migrated the monorepo to Biome (1,406 files) and built the team's AI coding-agent tooling: guardrail skills and a shared skills system.",
         "Shipped dedicated workspaces for five partner organisations in one codebase; 144 tickets closed across 30 releases."
       ]
+    },
+    {
+      "name": "Vessel",
+      "position": "Technical Cofounder",
+      "startDate": "2023-08",
+      "endDate": "2024-01",
+      "summary": "Brand strategy platform · pre-seed startup"
     },
     {
       "name": "Seed Club",
@@ -64,14 +71,29 @@
       ]
     },
     {
+      "name": "In The Paint LLC",
+      "position": "Consultant",
+      "startDate": "2016",
+      "summary": "Software consulting and contract work · the Aragon engagement ran through it"
+    },
+    {
       "name": "Earlier",
-      "position": "Arts management, music PR, experiential events"
+      "position": "Arts management, music PR, experiential events",
+      "highlights": [
+        "Developer DAO and Public Assembly DAO contributor; KERNEL KB3 fellow; Songcamp Elektra developer; ConsenSys-certified Ethereum developer.",
+        "Production assistant at Kamp Grizzly, production lead on Red Bull Music events, national publicist and artist manager at Tell All Your Friends PR."
+      ]
     }
   ],
   "skills": [
     {
       "name": "Languages",
-      "keywords": ["TypeScript", "Go", "Python", "Solidity"]
+      "keywords": [
+        "TypeScript",
+        "Go",
+        "Python",
+        "Solidity"
+      ]
     },
     {
       "name": "AI",

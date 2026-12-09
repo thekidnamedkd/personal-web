@@ -18,7 +18,7 @@ Independent studio practice · [grosspoetry.systems](https://grosspoetry.systems
 
 ### Aragon — Senior Product Engineer (Jan 2024 – Dec 2026)
 
-Promoted from Product Engineer · Remote · [github.com/aragon/app](https://github.com/aragon/app)
+Long-term contract via In The Paint LLC · Promoted from Product Engineer · Remote · [github.com/aragon/app](https://github.com/aragon/app)
 
 - #1 contributor to Aragon App, the open-source governance platform: 452 commits, +207k / −117k lines, and reviews on 31% of all merged PRs across 12 engineers.
 - Built multi-party approval workflows end to end: transaction review, execution and safety checks before signing (Safe multisig).
@@ -26,6 +26,10 @@ Promoted from Product Engineer · Remote · [github.com/aragon/app](https://gith
 - Made gov-ui-kit, Aragon's open-source design system, AI-ready: Storybook-documented components that power an AI design-to-code workflow.
 - Migrated the monorepo to Biome (1,406 files) and built the team's AI coding-agent tooling: guardrail skills and a shared skills system.
 - Shipped dedicated workspaces for five partner organisations in one codebase; 144 tickets closed across 30 releases.
+
+### Vessel — Technical Cofounder (Aug 2023 – Jan 2024)
+
+Brand strategy platform · pre-seed startup
 
 ### Seed Club — Product Engineer (Jul 2022 – Jan 2023)
 
@@ -35,7 +39,14 @@ Promoted from Product Engineer · Remote · [github.com/aragon/app](https://gith
 
 - Rebuilt the studio site from Webflow to Node.js and React, with CI/CD and AWS infrastructure (S3, Lambda, EventBridge).
 
+### In The Paint LLC — Consultant (2016 – Present)
+
+Software consulting and contract work · the Aragon engagement ran through it
+
 ### Earlier — Arts management, music PR, experiential events
+
+- Developer DAO and Public Assembly DAO contributor; KERNEL KB3 fellow; Songcamp Elektra developer; ConsenSys-certified Ethereum developer.
+- Production assistant at Kamp Grizzly, production lead on Red Bull Music events, national publicist and artist manager at Tell All Your Friends PR.
 
 ## Numbers (Aragon)
 
