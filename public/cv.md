@@ -15,6 +15,7 @@ Senior Product Engineer with a systems mindset, working between design and engin
 Independent studio practice · [grosspoetry.systems](https://grosspoetry.systems)
 
 - Building open-source control tools for AI agents in Go and TypeScript; 5 released, including an agent-queryable docs compiler, a review gate for agent-authored PRs and a deterministic agent-readiness score.
+- Writing at grosspoetry.systems/writing.
 
 ### Aragon — Senior Product Engineer (Jan 2024 – Dec 2026)
 

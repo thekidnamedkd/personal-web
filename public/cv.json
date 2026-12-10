@@ -26,7 +26,8 @@
       "startDate": "2026",
       "summary": "Independent studio practice",
       "highlights": [
-        "Building open-source control tools for AI agents in Go and TypeScript; 5 released, including an agent-queryable docs compiler, a review gate for agent-authored PRs and a deterministic agent-readiness score."
+        "Building open-source control tools for AI agents in Go and TypeScript; 5 released, including an agent-queryable docs compiler, a review gate for agent-authored PRs and a deterministic agent-readiness score.",
+        "Writing at grosspoetry.systems/writing."
       ]
     },
     {
