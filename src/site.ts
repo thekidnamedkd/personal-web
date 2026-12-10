@@ -4,7 +4,7 @@ export const SITE = process.env.SITE_URL ?? "https://kevin-davis.com";
 export const NAME = "Kevin Davis";
 // Header, share card, meta description, llms.txt and JSON-LD. The page title carries NAME, so the description is this alone.
 // The CV over SSH: the header button and llms.txt both read this.
-export const SSH_HOST = "whois.kevin-davis.com";
+const SSH_HOST = "whois.kevin-davis.com";
 export const SSH_COMMAND = `ssh ${SSH_HOST}`;
 // The non-interactive form, for agents that would otherwise block on the TUI.
 export const SSH_MARKDOWN = `${SSH_COMMAND} cv --md`;
