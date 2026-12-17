@@ -2,6 +2,7 @@
 // `pnpm deploy:test` sets SITE_URL so previews there fetch their own share image; `pnpm deploy` clears it.
 export const SITE = process.env.SITE_URL ?? "https://kevin-davis.com";
 export const NAME = "Kevin Davis";
+export const JOB_TITLE = "Senior Product Engineer";
 // Header, share card, meta description, llms.txt and JSON-LD. The page title carries NAME, so the description is this alone.
 // The CV over SSH: the header button and llms.txt both read this.
 const SSH_HOST = "whois.kevin-davis.com";

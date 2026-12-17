@@ -8,7 +8,7 @@ import Github from "../icons/github.svg";
 import Mail from "../icons/mail.svg";
 import Spotify from "../icons/spotify.svg";
 import X from "../icons/x.svg";
-import { NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
+import { JOB_TITLE, NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
 
 const { title = NAME } = Astro.props as { title?: string };
 const url = new URL(Astro.url.pathname, SITE).href;
@@ -26,6 +26,7 @@ const person = {
   "@id": `${SITE}/#me`,
   name: NAME,
   url: SITE,
+  jobTitle: JOB_TITLE,
   description: TAGLINE,
   sameAs: PROFILES.map((p) => p.href),
 };
