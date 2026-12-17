@@ -104,7 +104,8 @@ const person = {
       </main>
 
       {/* Persisted across page swaps, so the email button keeps its listener. */}
-      <footer class="ml-auto flex items-center gap-4" transition:persist="footer">
+      <footer class="flex w-full items-center gap-4" transition:persist="footer">
+        <a class="text-ink hover:text-hover focus-visible:text-hover active:text-hover mr-auto text-sm underline" href="/cv/">CV</a>
         {
           social.map(({ label, href, Icon }) => (
             <a aria-label={label} class="text-ink hover:text-hover pointer-coarse:-m-2 pointer-coarse:p-2 no-underline" href={href} rel="noopener noreferrer" target="_blank">
