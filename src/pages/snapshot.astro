@@ -1,9 +1,10 @@
 ---
 import Groups from "../components/groups.astro";
 import Page from "../layouts/page.astro";
+import { NAME } from "../site";
 ---
 
-<Page title="Kevin Davis: snapshot">
+<Page title={`${NAME}: snapshot`}>
   <h1 class="sr-only">Snapshot</h1>
   <Groups collection="snapshot" />
 </Page>

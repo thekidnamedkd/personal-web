@@ -10,7 +10,7 @@ import Spotify from "../icons/spotify.svg";
 import X from "../icons/x.svg";
 import { NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
 
-const { title = "kd" } = Astro.props as { title?: string };
+const { title = NAME } = Astro.props as { title?: string };
 const url = new URL(Astro.url.pathname, SITE).href;
 const path = Astro.url.pathname;
 const nav = [
