@@ -10,12 +10,6 @@ export const SSH_COMMAND = `ssh ${SSH_HOST}`;
 export const SSH_MARKDOWN = `${SSH_COMMAND} cv --md`;
 export const TAGLINE = "fullstack dev with analogue interests";
 
-/** The two PDF CVs. Sent by hand, and kept out of search and llms.txt on purpose. */
-export const CV_FILES = [
-  { label: "CV (plain)", href: "/cv-plain.pdf" },
-  { label: "CV (visual)", href: "/cv-visual.pdf" },
-] as const;
-
 /** Profiles elsewhere: the footer icons, llms.txt and the JSON-LD `sameAs` all read this. */
 export const PROFILES = [
   { label: "GitHub", href: "https://github.com/thekidnamedkd" },

@@ -8,7 +8,7 @@ import Github from "../icons/github.svg";
 import Mail from "../icons/mail.svg";
 import Spotify from "../icons/spotify.svg";
 import X from "../icons/x.svg";
-import { CV_FILES, NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
+import { NAME, PROFILES, SITE, SSH_COMMAND, TAGLINE } from "../site";
 
 const { title = "kd" } = Astro.props as { title?: string };
 const url = new URL(Astro.url.pathname, SITE).href;
@@ -104,14 +104,6 @@ const person = {
 
       {/* Persisted across page swaps, so the email button keeps its listener. */}
       <footer class="ml-auto flex items-center gap-4" transition:persist="footer">
-        <p class="m-0 mr-auto flex items-center gap-2 text-xs lg:text-sm">
-          {CV_FILES.map(({ label, href }, i) => (
-            <>
-              {i > 0 && <span aria-hidden="true">·</span>}
-              <a class="text-ink hover:text-hover underline" download href={href}>{label}</a>
-            </>
-          ))}
-        </p>
         {
           social.map(({ label, href, Icon }) => (
             <a aria-label={label} class="text-ink hover:text-hover pointer-coarse:-m-2 pointer-coarse:p-2 no-underline" href={href} rel="noopener noreferrer" target="_blank">

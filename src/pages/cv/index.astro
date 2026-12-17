@@ -1,0 +1,85 @@
+---
+// public/cv/{visual,plain}/ are the design-canvas exports from "Kevin Davis CV 2026", copied as-is
+// with their _runtime/ and assets/ (excluded from fmt, lint and knip). The one local change is a
+// <meta name="viewport" content="width=794"> so phones fit the A4 page. Re-apply it on re-export.
+// visual.pdf and plain.pdf are the matching PDFs from the same export, not generated from cv.yaml.
+import { SSH_COMMAND } from "../../site";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Kevin Davis CV</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #e0ac00; color: #000; font: 16px/1.5 system-ui, sans-serif; }
+      main { width: min(28rem, calc(100% - 2rem)); padding: 2rem 0; }
+      h1 { margin: 0 0 .25rem; }
+      p { margin: 0 0 1.5rem; }
+      nav { display: grid; gap: .75rem; }
+      a { display: block; padding: .9rem 1rem; border: 1px solid currentColor; background: #fff8e6; color: inherit; text-decoration: none; box-shadow: 3px 3px 0 #000; }
+      a:hover, a:focus-visible { background: #9ee97a; }
+      a:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
+      a:active { background: #ddd; box-shadow: none; transform: translate(3px, 3px); }
+      .shell { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-top: 1.5rem; padding: .6rem .6rem .6rem 1rem; background: #000; color: #fff; }
+      .shell code { font: .9rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; overflow-x: auto; white-space: nowrap; }
+      .shell code::before { content: "$ "; color: #9ee97a; }
+      .shell button { flex: none; min-width: 4.5rem; padding: .35rem .7rem; border: 1px solid #fff; background: transparent; color: #fff; font: inherit; font-size: .85rem; cursor: pointer; }
+      .shell button:hover, .shell button:focus-visible { background: #9ee97a; color: #000; border-color: #9ee97a; }
+      .shell button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+      .shell button:active { background: #ddd; }
+      .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kevin Davis CV</h1>
+      <p>Choose a format.</p>
+      <nav aria-label="CV formats">
+        <a href="/cv/visual/">Visual HTML</a>
+        <a href="/cv/plain/">Plain HTML</a>
+        <a download="Kevin_Davis_CV_2026_Visual.pdf" href="/cv/visual.pdf">Visual PDF ↓</a>
+        <a download="Kevin_Davis_CV_2026_Plain.pdf" href="/cv/plain.pdf">Plain PDF ↓</a>
+        <a href="/cv.md">Markdown</a>
+        <a href="/cv.json">JSON</a>
+      </nav>
+      <div class="shell">
+        <code>{SSH_COMMAND}</code>
+        <button type="button" data-copy={SSH_COMMAND}>Copy</button>
+        <output class="sr"></output>
+      </div>
+    </main>
+    <script>
+      // The <output> is a live region, so screen readers hear the result as well as seeing the label change.
+      const button = document.querySelector<HTMLButtonElement>(".shell button");
+      const status = document.querySelector<HTMLOutputElement>(".shell output");
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      button?.addEventListener("click", async () => {
+        const value = button.dataset.copy ?? "";
+        clearTimeout(timer);
+        try {
+          await navigator.clipboard.writeText(value);
+          button.textContent = "Copied";
+          if (status) {
+            status.textContent = `Copied ${value}`;
+          }
+        } catch {
+          // No clipboard: select the command so the platform's copy shortcut works.
+          getSelection()?.selectAllChildren(button.previousElementSibling as Node);
+          button.textContent = "Selected";
+          if (status) {
+            status.textContent = `Selected ${value}; copy it with your keyboard`;
+          }
+        }
+        timer = setTimeout(() => {
+          button.textContent = "Copy";
+          if (status) {
+            status.textContent = "";
+          }
+        }, 2000);
+      });
+    </script>
+  </body>
+</html>

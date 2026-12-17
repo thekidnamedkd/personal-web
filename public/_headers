@@ -2,14 +2,13 @@
 /*.txt
   Content-Type: text/plain; charset=utf-8
 
-# The PDF CVs are for sending to people, not for indexing. noindex only works
-# on a fetchable URL, so robots.txt deliberately does not Disallow these; this
-# header is the whole mechanism.
-/cv-plain.pdf
-  Content-Type: application/pdf
-  Content-Disposition: attachment; filename="Kevin Davis - CV (plain).pdf"
+# Human CV pages and PDFs are unlisted; /cv.md and /cv.json remain advertised for agents.
+# noindex only works on a fetchable URL, so robots.txt deliberately does not Disallow these.
+/cv/*
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
-/cv-visual.pdf
+/cv/visual.pdf
   Content-Type: application/pdf
-  Content-Disposition: attachment; filename="Kevin Davis - CV (visual).pdf"
-  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet
+  Content-Disposition: attachment; filename="Kevin_Davis_CV_2026_Visual.pdf"
+/cv/plain.pdf
+  Content-Type: application/pdf
+  Content-Disposition: attachment; filename="Kevin_Davis_CV_2026_Plain.pdf"

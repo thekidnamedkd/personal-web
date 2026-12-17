@@ -12,6 +12,6 @@ export default defineConfig({
   trailingSlash: "always",
   // Pages load on hover or tap, before the click lands.
   prefetch: { prefetchAll: true, defaultStrategy: "hover" },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.endsWith("/cv/") })],
   vite: { plugins: [tailwindcss()] },
 });
